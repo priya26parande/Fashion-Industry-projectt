@@ -1,0 +1,476 @@
+body {
+    background-color: #fff5e6;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+h1{
+    background-color: #222222;
+    color: #d4af37;
+    text-align: center;
+    padding: 25px;
+    font-size: 35px;
+}
+
+h2{
+    color: #333333;
+    font-size: 18px;
+    line-height 1.8;
+    text-align: center;
+    margin: 15px 40px;
+}
+
+h3 {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+p {
+   color: #333333;
+   font-size: 18px;
+   line-height: 1.8;
+   text-align: center;
+   margin: 15px 40px;
+
+}
+
+nav {
+    background-color: #222222;
+    text-align: center;
+    padding: 18px;
+    margin-top: 10px;
+}
+
+nav a {
+    color: #d4af37;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 15px;
+    padding: 10px;
+    display: inline-block; 
+}
+
+nav a:hover {
+    background-color: #d4af37;
+    color: black;
+    border-radius: 5px;
+}
+
+.fashion-image {
+    width: 70%;
+    max-width: 750px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.fashion-image img {
+  width: 100%;
+ height: 340px;
+object-fit: contain;
+display: block;
+border-radius: 15px;
+box-shadow: 0px 4px 15px gray;
+}
+
+/* About Page Design */
+
+.about-page  {
+    background-color: #fff5e9;
+}
+
+.about-page h1 {
+    padding: 30px;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.about-page h2 {
+    color: #a17a32;
+    font-size: 27px;
+    text-align: center;
+    margin: 35px auto 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #d4af37;
+    width: 70%
+}
+
+.about-page p {
+    background-color: white;
+    color: #444;
+    font-size: 17px;
+    line-height: 2;
+    text-align: center;
+    max-width: 850px;
+    margin: 15px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 3px 12px #d6c8b5;
+}
+
+.about-page h3 {
+    backgroud-color: #222
+    color: #d4af37;
+    padding: 25px;
+    margin-top: 35px;
+    letter-spacing: 1px;
+    border-radius: 8px;
+}
+
+/* Collection Page Design */
+
+.collection-page {
+    background-color: #fff5e9;
+}
+
+.collection-page h1 {
+    letter-spacing: 3px;
+    padding: 30px;
+}
+
+.collection-page h2 {
+    background-color: white;
+    color: #9b702e;
+    width: 75%;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 3px 12px #d6c8b5
+}
+
+.collection-page p {
+    background-color: #f2e5df;
+    color: #333;
+    max-width: 850px;
+    margin: 15px auto; 
+    padding: 20px;
+    text-align: center;
+    font-size: 17px;
+    line-height: 1.8;
+    border-radius: 10px;
+}
+
+.collection-page h3 {
+    background-color: #222;
+    color: #d4af37;
+    padding: 25px;
+    text-align: center;
+    margin-top: 35px;
+}
+
+
+.collection-card {
+    display: block;
+    width: 80%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    text-align: canter;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px #cbbda8;
+}
+
+.collection-card img {
+    display: block;
+    width: 80%;
+    max-width: 400px;
+    height: 350px;
+    object-fit: cover;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+.collection-card h2 {
+    width: auto;
+    margin: 10px auto;
+    box-shadow: none;
+}
+
+.collection-card p {
+    text-align: center;
+    margin: 15px auto;
+}
+
+/* BEAUTIFUL LUXURY FASHION THEME */
+
+body {
+    background: linear-gradient;
+        135deg,
+        #ead8c3,
+        #d8bda0,
+        #f3e7d7,
+    );
+    color: #392a23;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Heading */
+
+h1 {
+    background-color: #30231f;
+    color: #e5c17b;
+    padding: 30px;
+    text-align: center;
+}
+
+nav {
+    background-color: #30231f;
+    padding: 20px;
+    text-align: center;
+}
+
+/* ALL Headings */
+
+h2 {
+    color: #704b32;
+}
+
+/* About Page Cards */
+
+.about-page p {
+    background-color: #f3e5d3;
+    color: #392a23;
+    border: 1px solid #c6a47d;
+}
+
+/* Collection Page Cards */
+
+.collection-card {
+    background-color: linear-gradient;
+       135deg,
+       #ead8c3,
+       #d8bda0,
+       #f3e7d7,
+    );;
+}
+
+.collection-card {
+    background-color: #f5e8d7;
+    border 2px solid #c5a276;
+    box-shadow: 0px 5px 15px #9b8066;
+}
+
+.collection-card h2 {
+    background-color: transparent;
+    color: #704b32;
+}
+
+.collection-card p {
+    background-color: #e5d0b7;
+    color: #392a23;
+}
+
+/* Home Page Introduction */
+
+.intro {
+    background-color: #f3e5d3;
+    margin: 25px;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+/* Footer 8/
+
+h3 {
+   background-color: #30231f;
+   color: #e5c17b;
+   text-align: center;
+   padding: 25px;
+}
+
+/* Latest Trends Page Center Alignment */
+
+.trends-page {
+    text-align: center;
+}
+
+.trends-page h1,
+.trends-page h2,
+.trends-page h3,
+.trends-page p {
+    text-align: center;
+}
+
+.trend-banner {
+    text-align: center;
+    margin: 30px auto;
+    padding: 30px;
+    width: 85%;
+}
+
+.trend-box {
+    width: 80%;
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 25px;
+    text-align: center;
+    background-color: #f3e5d3;
+    border: 2px solid #c5a276;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #b9a18a;
+}
+
+.trend-box ul  {
+    display: inline-block;
+    text-align: left;
+    padding-left: 25px;
+    line-height: 2;
+}
+
+.trend-footer {
+    text-align: center;
+    margin: 30px auto;
+}
+
+/* CONTACT PAGE DESIGN */
+
+.contact-page {
+    background: linear-gradient(
+        135deg,
+        #ead8c3,
+        #d8bda0,
+        #f3e7d7
+    );
+    text-align: center;
+}
+
+/* Contact-Banner */
+
+.contact-banner {
+    background-color: #f5e8d7;
+    width: 85%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px #b9a18a;
+}
+
+.contact-banner h2 {
+    background-color: #f5e8d7;
+    width: 755;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 30px;
+    border: 2px solid #c5a276;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px #a88d72;
+}
+
+.contact-container h2 {
+    color: #704b32;
+    margin-bottom: 25px;
+}
+
+.contact-container label {
+    display: block;
+    text-align: left;
+    margin: 15px 0 8px;
+    font-weight: bold;
+    color: #392a23;
+}
+
+.contact-container input,
+.contact-container textarea {
+    width: 95%;
+    padding: 13px;
+    border: 1px solid #b99a73;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #fffaf3;
+    font-family: Arial;
+}
+
+.contact-container textarea {
+    resize: vertical;
+}
+
+/* Submit Button*/
+
+.contact-container button {
+    background-color: #30231f;
+    color: #e5c17b;
+    padding: 14px auto;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.contact-container button:hover {
+    background-color: #8b653b;
+    color: white;
+}
+
+/* Contact Information */
+
+.contact-details {
+    background-color: #30231f;
+    color: #f5e8d7;
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.contact-details h2 {
+    color: #e5c17b;
+}
+
+.contact-page h3{
+    background-color: #30231f;
+    color: #e5c17b;
+    padding: 25px;
+}
+
+/* MOBILE FRIENDLY WEBSITE */
+
+@media screen and (max-width: 768px)
+{
+    body {
+        margin: 0;
+        padding: 10px;
+    }
+    h1 {
+        font-size: 24px;
+        padding: 20px;
+    }
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+    nav a {
+        text-align: center;
+    }
+    .collection-card {
+        width: 90%;
+        margin: 20px auto;
+    }
+    .collection-card img {
+        width: 100%;
+        padding: 15px;
+    }
+    .contact-container {
+        width: 90%;
+        padding: 15px;
+
+    }
+
+    .trend-box,
+    .trend-banner,
+    .contact-details {
+        width: 90%;
+        box-sizing: border-box;
+    }
+    .contact-container input,
+    .contact-container textarea {
+        width: 90%;
+    }
+}
